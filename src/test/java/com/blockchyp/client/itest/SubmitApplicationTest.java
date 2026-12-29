@@ -45,7 +45,7 @@ public class SubmitApplicationTest extends BaseTestCase {
         request.setTaxIdNumber("123456789");
         request.setEntityType("CORPORATION");
         request.setStateOfIncorporation("UT");
-        request.setMerchantType("RETAIL");
+        request.setMerchantType("Retail");
         request.setBusinessDescription("Payment processing solutions");
         request.setYearsInBusiness("5");
         request.setBusinessPhoneNumber("5555551234");
@@ -83,7 +83,7 @@ public class SubmitApplicationTest extends BaseTestCase {
         contactHomeAddress.setPostalCode("84042");
         contactHomeAddress.setCountryCode("US");
         request.setContactHomeAddress(contactHomeAddress);
-        request.setContactRole("OWNER");
+        request.setContactRole("partial-owner");
 
         Collection owners = new ArrayList();
         Owner owners0 = new Owner();
@@ -120,10 +120,10 @@ public class SubmitApplicationTest extends BaseTestCase {
         request.setHighTransaction("1000.00");
         request.setAverageMonth("10000.00");
         request.setHighMonth("20000.00");
-        request.setRefundPolicy("30_DAYS");
+        request.setRefundPolicy("Refund");
         request.setRefundDays("30");
         request.setTimeZone("America/Denver");
-        request.setBatchCloseTime("23:59");
+        request.setBatchCloseTime("19:00");
         request.setMultipleLocations("false");
         request.setEbtRequested("false");
         request.setEcommerce("true");

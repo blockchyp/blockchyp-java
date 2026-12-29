@@ -118,16 +118,18 @@ public class Address {
      }
 
     /**
-     * Sets the ISO country code associated with the street address.
-     * @param value the ISO country code associated with the street address.
+     * Sets the country code associated with the street address.
+     * @param value the country code associated with the street address. For merchant
+     * applications, use the two-letter code (ISO 3166-1 alpha-2), such as US.
      */
      public void setCountryCode(String value) {
           this.countryCode = value;
      }
 
     /**
-     * Gets the ISO country code associated with the street address.
-     * @return the ISO country code associated with the street address.
+     * Gets the country code associated with the street address.
+     * @return the country code associated with the street address. For merchant
+     * applications, use the two-letter code (ISO 3166-1 alpha-2), such as US.
      */
      @JsonProperty("countryCode")
      public String getCountryCode() {

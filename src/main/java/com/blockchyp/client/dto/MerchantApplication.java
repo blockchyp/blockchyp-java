@@ -204,7 +204,8 @@ public class MerchantApplication {
 
     /**
      * Sets the type of business entity.
-     * @param value the type of business entity.
+     * @param value the type of business entity. Accepted values: CORPORATION, LLC,
+     * PARTNERSHIP, SOLE_PROPRIETORSHIP, NON_PROFIT, GOVT.
      */
      public void setEntityType(String value) {
           this.entityType = value;
@@ -212,7 +213,8 @@ public class MerchantApplication {
 
     /**
      * Gets the type of business entity.
-     * @return the type of business entity.
+     * @return the type of business entity. Accepted values: CORPORATION, LLC,
+     * PARTNERSHIP, SOLE_PROPRIETORSHIP, NON_PROFIT, GOVT.
      */
      @JsonProperty("entityType")
      public String getEntityType() {
@@ -237,16 +239,18 @@ public class MerchantApplication {
      }
 
     /**
-     * Sets the primary type of business (e.
-     * @param value the primary type of business (e.g., Retail, Service, etc.).
+     * Sets the primary type of business.
+     * @param value the primary type of business. Accepted values: Retail, Service,
+     * Lodging, Restaurant, Professional, Non Profit, Government Agency, Other.
      */
      public void setMerchantType(String value) {
           this.merchantType = value;
      }
 
     /**
-     * Gets the primary type of business (e.
-     * @return the primary type of business (e.g., Retail, Service, etc.).
+     * Gets the primary type of business.
+     * @return the primary type of business. Accepted values: Retail, Service, Lodging,
+     * Restaurant, Professional, Non Profit, Government Agency, Other.
      */
      @JsonProperty("merchantType")
      public String getMerchantType() {
@@ -527,7 +531,8 @@ public class MerchantApplication {
 
     /**
      * Sets the role of the primary contact in the business.
-     * @param value the role of the primary contact in the business.
+     * @param value the role of the primary contact in the business. Accepted values:
+     * full-owner, partial-owner, non-owner.
      */
      public void setContactRole(String value) {
           this.contactRole = value;
@@ -535,7 +540,8 @@ public class MerchantApplication {
 
     /**
      * Gets the role of the primary contact in the business.
-     * @return the role of the primary contact in the business.
+     * @return the role of the primary contact in the business. Accepted values:
+     * full-owner, partial-owner, non-owner.
      */
      @JsonProperty("contactRole")
      public String getContactRole() {
@@ -646,7 +652,8 @@ public class MerchantApplication {
 
     /**
      * Sets the refund policy of the business.
-     * @param value the refund policy of the business.
+     * @param value the refund policy of the business. Accepted values: Refund, Store
+     * Credit.
      */
      public void setRefundPolicy(String value) {
           this.refundPolicy = value;
@@ -654,7 +661,7 @@ public class MerchantApplication {
 
     /**
      * Gets the refund policy of the business.
-     * @return the refund policy of the business.
+     * @return the refund policy of the business. Accepted values: Refund, Store Credit.
      */
      @JsonProperty("refundPolicy")
      public String getRefundPolicy() {
@@ -679,16 +686,18 @@ public class MerchantApplication {
      }
 
     /**
-     * Sets the time zone of the business.
-     * @param value the time zone of the business.
+     * Sets the merchant's local time zone, as an IANA time zone name.
+     * @param value the merchant's local time zone, as an IANA time zone name. Example:
+     * America/New_York.
      */
      public void setTimeZone(String value) {
           this.timeZone = value;
      }
 
     /**
-     * Gets the time zone of the business.
-     * @return the time zone of the business.
+     * Gets the merchant's local time zone, as an IANA time zone name.
+     * @return the merchant's local time zone, as an IANA time zone name. Example:
+     * America/New_York.
      */
      @JsonProperty("timeZone")
      public String getTimeZone() {
@@ -696,16 +705,20 @@ public class MerchantApplication {
      }
 
     /**
-     * Sets the time when the daily batch should close.
-     * @param value the time when the daily batch should close.
+     * Sets the time when the daily batch should close, in the merchant's timeZone.
+     * @param value the time when the daily batch should close, in the merchant's
+     * timeZone. Use 24 hour HH:MM format. For next day funding, batches must close before
+     * 9:30 PM Eastern. Example: 20:00 with America/Chicago is 9:00 PM Eastern.
      */
      public void setBatchCloseTime(String value) {
           this.batchCloseTime = value;
      }
 
     /**
-     * Gets the time when the daily batch should close.
-     * @return the time when the daily batch should close.
+     * Gets the time when the daily batch should close, in the merchant's timeZone.
+     * @return the time when the daily batch should close, in the merchant's timeZone. Use
+     * 24 hour HH:MM format. For next day funding, batches must close before 9:30 PM
+     * Eastern. Example: 20:00 with America/Chicago is 9:00 PM Eastern.
      */
      @JsonProperty("batchCloseTime")
      public String getBatchCloseTime() {
@@ -714,7 +727,8 @@ public class MerchantApplication {
 
     /**
      * Sets Indicates if the business has multiple locations.
-     * @param value Indicates if the business has multiple locations.
+     * @param value Indicates if the business has multiple locations. Accepted values:
+     * true, false.
      */
      public void setMultipleLocations(String value) {
           this.multipleLocations = value;
@@ -722,7 +736,8 @@ public class MerchantApplication {
 
     /**
      * Gets Indicates if the business has multiple locations.
-     * @return Indicates if the business has multiple locations.
+     * @return Indicates if the business has multiple locations. Accepted values: true,
+     * false.
      */
      @JsonProperty("multipleLocations")
      public String getMultipleLocations() {
@@ -765,7 +780,8 @@ public class MerchantApplication {
 
     /**
      * Sets Indicates if the business wants to accept EBT cards.
-     * @param value Indicates if the business wants to accept EBT cards.
+     * @param value Indicates if the business wants to accept EBT cards. Accepted values:
+     * true, false.
      */
      public void setEbtRequested(String value) {
           this.ebtRequested = value;
@@ -773,7 +789,8 @@ public class MerchantApplication {
 
     /**
      * Gets Indicates if the business wants to accept EBT cards.
-     * @return Indicates if the business wants to accept EBT cards.
+     * @return Indicates if the business wants to accept EBT cards. Accepted values:
+     * true, false.
      */
      @JsonProperty("ebtRequested")
      public String getEbtRequested() {
@@ -800,6 +817,7 @@ public class MerchantApplication {
     /**
      * Sets Indicates if the business plans to accept payments through a website.
      * @param value Indicates if the business plans to accept payments through a website.
+     * Accepted values: true, false.
      */
      public void setEcommerce(String value) {
           this.ecommerce = value;
@@ -808,6 +826,7 @@ public class MerchantApplication {
     /**
      * Gets Indicates if the business plans to accept payments through a website.
      * @return Indicates if the business plans to accept payments through a website.
+     * Accepted values: true, false.
      */
      @JsonProperty("ecommerce")
      public String getEcommerce() {
@@ -902,6 +921,7 @@ public class MerchantApplication {
     /**
      * Sets Indicates if the business plans to process recurring payments.
      * @param value Indicates if the business plans to process recurring payments.
+     * Accepted values: true, false.
      */
      public void setSubscriptionsSupported(String value) {
           this.subscriptionsSupported = value;
@@ -909,7 +929,8 @@ public class MerchantApplication {
 
     /**
      * Gets Indicates if the business plans to process recurring payments.
-     * @return Indicates if the business plans to process recurring payments.
+     * @return Indicates if the business plans to process recurring payments. Accepted
+     * values: true, false.
      */
      @JsonProperty("subscriptionsSupported")
      public String getSubscriptionsSupported() {
@@ -918,7 +939,8 @@ public class MerchantApplication {
 
     /**
      * Sets the frequency of recurring payments (if applicable).
-     * @param value the frequency of recurring payments (if applicable).
+     * @param value the frequency of recurring payments (if applicable). Accepted
+     * values: Annual, Quarterly, Monthly, Daily.
      */
      public void setSubscriptionFrequency(String value) {
           this.subscriptionFrequency = value;
@@ -926,7 +948,8 @@ public class MerchantApplication {
 
     /**
      * Gets the frequency of recurring payments (if applicable).
-     * @return the frequency of recurring payments (if applicable).
+     * @return the frequency of recurring payments (if applicable). Accepted values:
+     * Annual, Quarterly, Monthly, Daily.
      */
      @JsonProperty("subscriptionFrequency")
      public String getSubscriptionFrequency() {
